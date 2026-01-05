@@ -1,0 +1,51 @@
+[
+    {
+        "id": "164da5b0-43d1-4ecc-af8d-33b65689c620",
+        "user_id": "9fe5f74a-3bf7-475e-9bbd-dcb5808996b2",
+        "username": "peteraruwa",
+        "content": "Hello buddy",
+        "timestamp": "2026-01-05T22:55:13.970699+00:00"
+    },
+    {
+        "id": "315e0a16-516e-45b6-b02a-e33a46dbe694",
+        "user_id": "9fe5f74a-3bf7-475e-9bbd-dcb5808996b2",
+        "username": "peteraruwa",
+        "content": "How are you doing?",
+        "timestamp": "2026-01-05T22:55:26.956597+00:00"
+    },
+    {
+        "id": "36afbed6-017a-4188-bacb-1b4d18dfb419",
+        "user_id": "deea8047-4e40-4c88-8010-55b0a1426138",
+        "username": "jimijax",
+        "content": "Hello Peter",
+        "timestamp": "2026-01-05T23:00:27.268197+00:00"
+    },
+    {
+        "id": "8cf114a4-0c35-45ac-8697-dbb2dd032c59",
+        "user_id": "2100dad6-5395-4c3d-9ed6-066a8195b072",
+        "username": "peteraruwa",
+        "content": "Hi there",
+        "timestamp": "2026-01-05T23:00:37.764137+00:00"
+    },
+    {
+        "id": "0e47abf7-021f-4f8d-a354-4315dd1b0b2a",
+        "user_id": "deea8047-4e40-4c88-8010-55b0a1426138",
+        "username": "jimijax",
+        "content": "I am fine oh. Thank you",
+        "timestamp": "2026-01-05T23:00:56.666978+00:00"
+    },
+    {
+        "id": "ee2be228-e380-498a-996d-a76cd82ae9fd",
+        "user_id": "deea8047-4e40-4c88-8010-55b0a1426138",
+        "username": "jimijax",
+        "content": "Hmm",
+        "timestamp": "2026-01-05T23:01:25.096419+00:00"
+    },
+    {
+        "id": "64f6e3d6-7f83-4fd5-9160-fb985dfde25d",
+        "user_id": "ebf1bd64-063b-4b72-a5c5-05ddd407fc44",
+        "username": "jimijax",
+        "content": "Jeez",
+        "timestamp": "2026-01-05T23:01:36.278769+00:00"
+    }
+]
